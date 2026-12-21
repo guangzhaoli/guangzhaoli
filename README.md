@@ -1,43 +1,5 @@
-<h1 align="center">👋 Hi there, I'm Guangzhao Li (李光照)</h1>
-<h3 align="center">A passionate Software Engineering student from China exploring the world of AIGC.</h3>
+## Guangzhao Li (李光照)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=guangzhaoli&label=Profile%20views&color=0e75b6&style=flat" alt="guangzhaoli" />
-</p>
+I work on video generation, video editing, and world models.
 
----
-
-<p align="left"> <img src="https://user-images.githubusercontent.com/507615/94222825-1fedcc00-ff30-11ea-81fb-24765741f52c.gif" width="24" /> <b>About Me</b></p>
-
-🎓 I'm currently a **PhD student (Year 0)** at **Shanghai Jiao Tong University (上海交通大学)**.
-
-🌱 My primary research interest lies in the fascinating field of **AI Generated Content (AIGC)**.
-
-🎬 I'm particularly focused on **Video AIGC**, exploring innovative ways AI can revolutionize video creation, editing, and understanding.
-
-💻 I'm constantly learning, experimenting, and building cool things with code.
-
-
----
-
-<p align="left"> <img src="https://user-images.githubusercontent.com/507615/94222876-431f8c00-ff30-11ea-80a9-3843a49013c3.gif" width="24" /> <b>Current Focus</b> </p>
-
-*   🧠 Diving deep into **Generative Models** for video (AR, Diffusion Models, GANs, VAEs, etc.).
-*   🚀 Exploring **Efficient Model Architectures** and deployment for real-time video applications.
-*   🛠️ Building projects related to **AI-powered Video Editing & Synthesis**.
-*   📚 Learning more about **Computer Vision** fundamentals relevant to video analysis.
-
----
-
-
-<p align="left"> <img src="https://user-images.githubusercontent.com/507615/94224179-ae50e980-ff31-11ea-90ff-373c05de6099.gif" width="24" /> <b>Connect with Me</b> </p>
-
-📫 How to reach me:
-
-*   📧 Email: **gzhao.cs@gmail.com**
-
-*   💬 Or feel free to open an Issue on any of my repositories!
-
----
-
-<p align="center"> Thanks for visiting my profile! ✨ </p>
+[Homepage](https://guangzhaoli.github.io/)
